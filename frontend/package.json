@@ -1,0 +1,10 @@
+{
+  "name": "lenos-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node init && npm --prefix .. run dev:frontend",
+    "build": "node init && npm --prefix .. run build",
+    "preview": "npm --prefix .. run preview"
+  }
+}
